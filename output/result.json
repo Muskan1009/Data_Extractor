@@ -1,0 +1,875 @@
+{
+    "metadata": {
+        "page_count": 17
+    },
+    "pages": [
+        {
+            "page_number": 1,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nTCS\nComputer Science & Business\nSystems\nSemester 1 Curriculum",
+            "tables": []
+        },
+        {
+            "page_number": 2,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nDiscrete Mathematics (PCC-CS401)\nBoolean algebra: Introduction of Boolean algebra, truth table, basic logic gate, basic postulates\nof Boolean algebra, principle of duality, canonical form, Karnaugh map.\nAbstract algebra: Set, relation, group, ring, field.\nCombinatorics: Basic counting, balls and bins problems, generating functions, recurrence\nrelations. Proof techniques, principle of mathematical induction, pigeonhole principle.\nGraph Theory: Graphs and digraphs, complement, isomorphism, connectedness and\nreachability, adjacency matrix, Eulerian paths and circuits in graphs and digraphs, Hamiltonian\npaths and circuits in graphs and tournaments, trees; Planar graphs, Euler’s formula, dual of a\nplaner graph, independence number and clique number, chromatic number, statement of Four-\ncolor theorem.\nLogic: Propositional calculus - propositions and connectives, syntax; Semantics - truth\nassignments and truth tables, validity and satisfiability, tautology; Adequate set of connectives;\nEquivalence and normal forms; Compactness and resolution; Formal reducibility - natural\ndeduction system and axiom system; Soundness and completeness.\nText Books:\n1. Topics in Algebra, I. N. Herstein, John Wiley and Sons.\n2. Digital Logic & Computer Design, M. Morris Mano, Pearson.\n3. Elements of Discrete Mathematics, (Second Edition) C. L. LiuMcGraw Hill, New Delhi.\n4. Graph Theory with Applications, J. A. Bondy and U. S. R. Murty, Macmillan Press, London.\n5. Mathematical Logic for Computer Science, L. Zhongwan, World Scientific, Singapore.\nReference Books:\n1. Introduction to linear algebra. Gilbert Strang.\n2. Introductory Combinatorics, R. A. Brualdi, North-Holland, New York.\n3. Graph Theory with Applications to Engineering and Computer Science, N. Deo, Prentice\nHall, Englewood Cliffs.\n4. Introduction to Mathematical Logic, (Second Edition), E. Mendelsohn, Van-Nostrand,\nLondon.",
+            "tables": []
+        },
+        {
+            "page_number": 3,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nSTATISTICS, PROBABILITY AND CALCULUS\nIntroduction to Statistics: Definition of Statistics. Basic objectives. Applications in various\nbranches of science with examples. Collection of Data: Internal and external data, Primary and\nsecondary Data. Population and sample, Representative sample. Descriptive Statistics:\nClassification and tabulation of univariate data, graphical representation, Frequency curves.\nDescriptive measures - central tendency and dispersion. Bivariate data. Summarization, marginal\nand conditional frequency distribution.\nProbability: Concept of experiments, sample space, event. Definition of Combinatorial\nProbability. Conditional Probability, Bayes Theorem. Probability distributions: discrete &\ncontinuous distributions, Binomial, Poisson and Geometric distributions, Uniform, Exponential,\nNormal, Chi-square, t, F distributions. Expected values and moments: mathematical expectation\nand its properties, Moments (including variance) and their properties, interpretation, Moment\ngenerating function.\nCalculus: Basic concepts of Differential and integral calculus, application of double and triple\nintegral.\nText Books:\n1. Introduction of Probability Models, S. M. Ross, Academic Press, N.Y.\n2. Fundamentals of Statistics, vol. I & II, A. Goon, M. Gupta and B. Dasgupta, World Press.\n3. Higher Engineering Mathematics, B. S. Grewal, Khanna Publication, Delhi.\nReference Books:\n1. A first course in Probability, S. M. Ross, Prentice Hall.\n2. Probability and Statistics for Engineers, (Fourth Edition), I. R. Miller, J.E. Freund and R.\nJohnson, PHI.\n3. Introduction to the Theory of Statistics, A. M. Mood, F.A. Graybill and D.C. Boes, McGraw\nHill Education.\n4. Advanced Engineering Mathematics, (Seventh Edition), Peter V. O'Neil, Thomson Learning.\n5. Advanced Engineering Mathematics, (Second Edition) M. D. Greenberg, , Pearson\nEducation.\n6. Applied Mathematics, Vol. I & II, P. N. Wartikar and J. N. Wartikar, Vidyarthi Prakashan.",
+            "tables": []
+        },
+        {
+            "page_number": 4,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nFUNDAMENTALS OF COMPUTER SCIENCE + Lab\nGeneral problem Solving concepts: Algorithm, and Flowchart for problem solving with\nSequential Logic Structure, Decisions and Loops.\nImperative languages: Introduction to imperative language; syntax and constructs of a specific\nlanguage (ANSI C)\n Types Operator and Expressions with discussion of variable naming and Hungarian Notation:\nVariable Names, Data Type and Sizes (Little Endian Big Endian), Constants, Declarations,\nArithmetic Operators, Relational Operators, Logical Operators, Type Conversion, Increment\nDecrement Operators, Bitwise Operators, Assignment Operators and Expressions,\nPrecedence and Order of Evaluation, proper variable naming and Hungarian Notation.\n Control Flow with discussion on structured and unstructured programming: Statements and\nBlocks, If-Else-If, Switch, Loops – while, do, for, break and continue, goto labels, structured\nand un- structured programming.\n Functions and Program Structure with discussion on standard library: Basics of functions,\nparameter passing and returning type, C main return as integer, External, Auto, Local, Static,\nRegister Variables, Scope Rules, Block structure, Initialisation, Recursion, Pre-processor,\nStandard Library Functions and return types.\n Pointers and Arrays: Pointers and address, Pointers and Function Arguments, Pointers and\nArrays, Address Arithmetic, character Pointers and Functions, Pointer Arrays, Pointer to\nPointer, Multi-dimensional array and Row/column major formats, Initialisation of Pointer\nArrays, Command line arguments, Pointer to functions, complicated declarations and how\nthey are evaluated.\n Structures: Basic Structures, Structures and Functions, Array of structures, Pointer of\nstructures, Self-referral structures, Table look up, typedef, unions, Bit-fields\n Input and Output: Standard I/O, Formatted Output – printf, Formated Input – scanf, Variable\nlength argument list, file access including FILE structure, fopen, stdin, sdtout and stderr,\nError Handling including exit, perror and error.h, Line I/O, related miscellaneous functions.\n Unix system Interface: File Descriptor, Low level I/O – read and write, open, create, close\nand unlink, Random access – lseek, Discussions on Listing Directory, Storage allocator.\nProgramming Method: Debugging, Macro, User Defined Header, User Defined Library\nFunction, makefile utility.",
+            "tables": []
+        },
+        {
+            "page_number": 5,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nFUNDAMENTALS OF COMPUTER SCIENCE + Lab (continued)\nLaboratory\n1. Algorithm and flowcharts of small problems like GCD\n2. Structured code writing with:\ni. Small but tricky codes\nii. Proper parameter passing\niii. Command line Arguments\niv. Variable parameter\nv. Pointer to functions\nvi. User defined header\nvii. Make file utility\nviii. Multi file program and user defined libraries\nix. Interesting substring matching / searching programs\nx. Parsing related assignments\nText Books:\n1. The C Programming Language, (Second Edition) B. W. Kernighan and D. M. Ritchi, PHI.\n2. Programming in C, (Second Edition) B. Gottfried, Schaum Outline Series.\nReference Books:\n1. C: The Complete Reference, (Fourth Edition), Herbert Schildt, McGraw Hill.\n2. Let Us C, Yashavant Kanetkar, BPB Publications.",
+            "tables": []
+        },
+        {
+            "page_number": 6,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nPRINCIPLES OF ELECTRICAL ENGINEERING + Lab\nIntroduction: Concept of Potential difference, voltage, current, Fundamental linear passive and\nactive elements to their functional current-voltage relation, Terminology and symbols in order to\ndescribe electric networks, voltage source and current sources, ideal and practical sources,\nconcept of dependent and independent sources, Kirchhoff-s laws and applications to network\nsolutions using mesh and nodal analysis, Concept of work, power, energy, and conversion of\nenergy.\nDC Circuits: Current-voltage relations of the electric network by mathematical equations to\nanalyze the network (Thevenin’s theorem, Norton's Theorem, Maximum Power Transfer\ntheorem) Simplifications of networks using series-parallel, Star/Delta transformation.\nSuperposition theorem.\nAC Circuits: AC waveform definitions, form factor, peak factor, study of R-L, R-C,RLC series\ncircuit, R-L-C parallel circuit, phasor representation in polar and rectangular form, concept of\nimpedance, admittance, active, reactive, apparent and complex power, power factor, 3 phase\nBalanced AC Circuits (⅄-∆ & ⅄-⅄).\nElectrostatics and Electro-Mechanics: Electrostatic field, electric field strength, concept of\npermittivity in dielectrics, capacitor composite, dielectric capacitors, capacitors in series and\nparallel, energy stored in capacitors, charging and discharging of capacitors, Electricity and\nMagnetism, magnetic field and Faraday's law, self and mutual inductance, Ampere's law,\nMagnetic circuit, Single phase transformer, principle of operation, EMF equation, voltage ratio,\ncurrent ratio, KVA rating, efficiency and regulation, Electromechanical energy conversion.\nMeasurements and Sensors: Introduction to measuring devices/sensors and transducers\n(Piezoelectric and thermo-couple) related to electrical signals, Elementary methods for the\nmeasurement of electrical quantities in DC and AC systems (Current & Single-phase power).\nElectrical Wiring and Illumination system: Basic layout of the distribution system, Types of\nWiring System &Wiring Accessories, Necessity of earthing, Types of earthing, Safety devices &\nsystem.\nFor Further Reading - Principle of batteries, types, construction and application, Magnetic\nmaterial and B-H Curve, Basic concept of indicating and integrating instruments.",
+            "tables": []
+        },
+        {
+            "page_number": 7,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nPRINCIPLES OF ELECTRICAL ENGINEERING + Lab (continued)\nLaboratory\n1. Familiarization of electrical Elements, sources, measuring devices and transducers related to\nelectrical circuits\n2. Determination of resistance temperature coefficient\n3. Verification of Network Theorem (Superposition, Thevenin, Norton, Maximum Power\n4. Transfer theorem)\n5. Simulation of R-L-C series circuits for XL>XC , XL< XC\n6. Simulation of Time response of RC circuit\n7. Verification of relation in between voltage and current in three phase balanced star and delta\nconnected loads.\n8. Demonstration of measurement of electrical quantities in DC and AC systems.\nText Books:\n1. Electric Machinery, (Sixth Edition) A. E. Fitzgerald, Kingsely Jr Charles, D. Umans\nStephen, Tata McGraw Hill.\n2. A Textbook of Electrical Technology, (vol. I), B. L. Theraja, Chand and Company Ltd., New\nDelhi.\n3. Basic Electrical Engineering, V. K. Mehta, S. Chand and Company Ltd., New Delhi.\n4. Theory and problems of Basic Electrical Engineering, (Second Edition), J. Nagrath and\nKothari, Prentice Hall of India Pvt. Ltd.\nReference Books:\n1. Basic of Electrical Engineering, T. K. Nagsarkar and M. S. Sukhija, Oxford University Press.\nT. K. Nagsarkar and M. S. Sukhija, Basic of Electrical Engineering, Oxford University Press,\n2011.\n2. Introduction to Electrodynamics, D. J. Griffiths, (Fourth Edition), Cambridge University\nPress.\n3. Engineering Circuit Analysis, William H. Hayt & Jack E. Kemmerly, McGraw-Hill Book\nCompany Inc.\n4. Fundamentals of Electrical and Electronics Engineering, Smarjith Ghosh, Prentice Hall\n(India) Pvt. Ltd.",
+            "tables": []
+        },
+        {
+            "page_number": 8,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nPHYSICS FOR COMPUTING SCIENCE + Lab\nOscillation: Periodic motion-simple harmonic motion-characteristics of simple harmonic motion-\nvibration of simple spring-mass system. Resonance-definition, damped harmonic oscillator – heavy,\ncritical and light damping, energy decay in a damped harmonic oscillator, quality factor, forced\nmechanical and electrical oscillators.\nInterference-principle of superposition-Young's experiment: Theory of interference fringes-types of\ninterference-Fresnel's prism-Newton's rings, Diffraction-Two kinds of diffraction-Difference between\ninterference and diffraction-Fresnel's half period zone and zone plate-Fraunhofer diffraction at single slit-\nplane diffraction grating. Temporal and Spatial Coherence.\nPolarization of light: Polarization - Concept of production of polarized beam of light from two SHM\nacting at right angle; plane, elliptical and circularly polarized light, Brewster's law, double refraction.\nBasic Idea of Electromagnetisms: Continuity equation for current densities, Maxwell's equation in\nvacuum and non-conducting medium.\nQuantum Mechanics: Introduction- Planck's quantum theory- Matter waves, de-Broglie wavelength,\nHeisenberg's Uncertainty principle, time independent and time dependent Schrödinger's wave equation,\nPhysical significance of wave function, Particle in a one dimensional potential box, Heisenberg Picture.\nCrystallography: Basic terms-types of crystal systems, Bravais lattices, miller indices, d spacing,\nAtomic packing factor for SC, BCC, FCC and HCP structures, X-ray diffraction\nSemiconductor Physics: Conductor, Semiconductor and Insulator; Origin of Band Theory, Basic concept\nof Band theory,\nLaser and Fiber optics: Einstein's theory of matter radiation interaction and A and B coefficients;\namplification of light by population inversion, different types of lasers: Ruby Laser, CO2 and\nNeodymium YAG (Neodymium-doped Yttrium Aluminum Garnet); Properties of laser beams: mono-\nchromaticity, coherence, directionality and brightness, laser speckles, applications of lasers in\nengineering. Fiber optics and Applications, Types of optical fibers.\nThermodynamics: Zero-th law of thermodynamics, first law of thermodynamics, brief discussion on\napplication of 1st law, second law of thermodynamics and concept of Engine, entropy, change in entropy\nin reversible and irreversible processes.",
+            "tables": []
+        },
+        {
+            "page_number": 9,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nClear demarcation between qualitative and quantitative topics,\nClear indication of number of hours dedicated to the course.\nLaboratory\n1) Magnetic field along the axis of current carrying coil – Stewart and Gee\n2) Determination of Hall coefficient of semi-conductor\n3) Determination of Plank constant\n4) Determination of wave length of light by Laser diffraction method\n5) Determination of wave length of light by Newton's Ring method\n6) Determination of laser and optical fiber parameters\n7) Determination of Stefan's Constant.\nText Books:\n1.Concepts of Modern Physics, (Fifth Edition) A Beiser, McGraw Hill International.\n2.Fundamentals:\n1. Optics, (Fifth Edition)AjoyGhatak, Tata McGraw Hill.\n2. Sears &Zemansky University Physics, Addison-Wesley.\n3. Fundamentals of Optics,(Third Edition)Jenkins and White, McGraw-Hill.",
+            "tables": []
+        },
+        {
+            "page_number": 10,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nBusiness Communication & Value Science - I\nTEACHING SCHEME: EXAMINATION SCHEME: CREDITS ALLOTTED:\nLectures: 3 Hr./Week Semester Examination: 50 marks 4\nTutorials: 0 Hr. / Week Continuous Assessment: Yes\nLab: 2-4 Hrs. / Week Term Work: 50 marks\nCourse ID:\n1.6 (Year 1 Semester 1)\nLeadership Oriented Learning (LOL)\nNature of Course Behavioral\nPre requisites Basic Knowledge of high school English\nCourse Objectives:\n1 Understand what life skills are and their importance in leading a happy and well-adjusted life\n2 Motivate students to look within and create a better version of self\n3 Introduce them to key concepts of values, life skills and business communication\nCourse Outcomes:\nUpon completion of the course, students shall have ability to\nC1.6.1 Recognize the need for life skills and values\n[U]\nC1.6.2 Recognize own strengths and opportunities [U]\nC1.6.3 Apply the life skills to different situations [AP]\nC1.6.4 Understand the basic tenets of communication [U]\nC1.6.5 Apply the basic communication practices in different types of communication [AP]\nCourse Contents:\n Overview of the course with immersion activity\n Overview of biz communication\n Self-awareness, confidence and communication\n Essentials of Business communication",
+            "tables": [
+                [
+                    [
+                        "TEACHING SCHEME:",
+                        "EXAMINATION SCHEME:",
+                        "CREDITS ALLOTTED:"
+                    ],
+                    [
+                        "Lectures: 3 Hr./Week",
+                        "Semester Examination: 50 marks",
+                        "4"
+                    ],
+                    [
+                        "Tutorials: 0 Hr. / Week",
+                        "Continuous Assessment: Yes",
+                        ""
+                    ],
+                    [
+                        "Lab: 2-4 Hrs. / Week",
+                        "Term Work: 50 marks",
+                        ""
+                    ]
+                ],
+                [
+                    [
+                        "",
+                        null,
+                        "Leadership Oriented Learning (LOL)",
+                        null,
+                        "",
+                        null
+                    ],
+                    [
+                        "",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "Nature of Course",
+                        null,
+                        null,
+                        "Behavioral",
+                        null,
+                        null
+                    ],
+                    [
+                        "Pre requisites",
+                        null,
+                        null,
+                        "Basic Knowledge of high school English",
+                        null,
+                        null
+                    ],
+                    [
+                        "Course Objectives:",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "1",
+                        "Understand what life skills are and their importance in leading a happy and well-adjusted life",
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "2",
+                        "Motivate students to look within and create a better version of self",
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "3",
+                        "Introduce them to key concepts of values, life skills and business communication",
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "Course Outcomes:\nUpon completion of the course, students shall have ability to",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "C1.6.1",
+                        "Recognize the need for life skills and values",
+                        null,
+                        null,
+                        null,
+                        "[U]"
+                    ],
+                    [
+                        "C1.6.2",
+                        "Recognize own strengths and opportunities",
+                        null,
+                        null,
+                        null,
+                        "[U]"
+                    ],
+                    [
+                        "C1.6.3",
+                        "Apply the life skills to different situations",
+                        null,
+                        null,
+                        null,
+                        "[AP]"
+                    ],
+                    [
+                        "C1.6.4",
+                        "Understand the basic tenets of communication",
+                        null,
+                        null,
+                        null,
+                        "[U]"
+                    ],
+                    [
+                        "C1.6.5",
+                        "Apply the basic communication practices in different types of communication",
+                        null,
+                        null,
+                        null,
+                        "[AP]"
+                    ],
+                    [
+                        "Course Contents:",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        " Overview of the course with immersion activity\n Overview of biz communication\n Self-awareness, confidence and communication\n Essentials of Business communication",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ]
+                ]
+            ]
+        },
+        {
+            "page_number": 11,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\n Application of communication skills\n Application of Life Skills\n Assignment\nTotal Hours: 65\nText Books:\nThere are no prescribed texts for Semester 1 – there will be handouts and reference\nlinks shared.\nReference Books:\n1 English vocabulary in use – Alan Mc’carthy and O’dell\n2 APAART: Speak Well 1 (English language and communication)\n3 APAART: Speak Well 2 (Soft Skills)\n4 Business Communication – Dr. Saroj Hiremath\nWeb References:\n1 Train your mind to perform under pressure- Simon sinek\nhttps://curiosity.com/videos/simon-sinek-on-training-your-mind-to-perform-under-\npressure-capture-your-flag/\n2 Brilliant way one CEO rallied his team in the middle of layoffs\nhttps://www.inc.com/video/simon-sinek-explains-why-you-should-put-people-before-\nnumbers.html\n3 Will Smith's Top Ten rules for success\nhttps://www.youtube.com/watch?v=bBsT9omTeh0\nOnline Resources:\n1 https://www.coursera.org/learn/learning-how-to-learn\n2 https://www.coursera.org/specializations/effective-business-communication\nAssessment Methods & Levels (based on Blooms’ Taxonomy)\nFormative assessment (Max. Marks:20)\nBloom’s\nCourse Outcome Assessment Component Marks\nLevel\nC1.6.1 Understand Immersion (interview) 5\nC1.6.2 Understand Create Resume 4",
+            "tables": [
+                [
+                    [
+                        " Application of communication skills\n Application of Life Skills\n Assignment",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "Total Hours:",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        "65",
+                        null
+                    ],
+                    [
+                        "Text Books:",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "",
+                        null,
+                        "There are no prescribed texts for Semester 1 – there will be handouts and reference\nlinks shared.",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "Reference Books:",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "1",
+                        null,
+                        "English vocabulary in use – Alan Mc’carthy and O’dell",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "2",
+                        null,
+                        "APAART: Speak Well 1 (English language and communication)",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "3",
+                        null,
+                        "APAART: Speak Well 2 (Soft Skills)",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "4",
+                        null,
+                        "Business Communication – Dr. Saroj Hiremath",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "Web References:",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "1",
+                        null,
+                        "Train your mind to perform under pressure- Simon sinek\nhttps://curiosity.com/videos/simon-sinek-on-training-your-mind-to-perform-under-\npressure-capture-your-flag/",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "2",
+                        null,
+                        "Brilliant way one CEO rallied his team in the middle of layoffs\nhttps://www.inc.com/video/simon-sinek-explains-why-you-should-put-people-before-\nnumbers.html",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "3",
+                        null,
+                        "Will Smith's Top Ten rules for success\nhttps://www.youtube.com/watch?v=bBsT9omTeh0",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "Online Resources:",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "1",
+                        null,
+                        "https://www.coursera.org/learn/learning-how-to-learn",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "2",
+                        null,
+                        "https://www.coursera.org/specializations/effective-business-communication",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "",
+                        "Assessment Methods & Levels (based on Blooms’ Taxonomy)",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        ""
+                    ],
+                    [
+                        "",
+                        "Formative assessment (Max. Marks:20)",
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        ""
+                    ],
+                    [
+                        "Course Outcome",
+                        null,
+                        null,
+                        "Bloom’s\nLevel",
+                        "Assessment Component",
+                        "Marks",
+                        null,
+                        null
+                    ],
+                    [
+                        "C1.6.1",
+                        null,
+                        null,
+                        "Understand",
+                        "Immersion (interview)",
+                        "5",
+                        null,
+                        null
+                    ],
+                    [
+                        "C1.6.2",
+                        null,
+                        null,
+                        "Understand",
+                        "Create Resume",
+                        "4",
+                        null,
+                        null
+                    ]
+                ]
+            ]
+        },
+        {
+            "page_number": 12,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nC1.6.3 Apply Group Assignment – community service 5\nC1.6.4 Understand Group activities 3\nC1.6.5 Apply Record a conversation 3\nSummative Assessment based on End Semester Project\nBloom’s Level\nUnderstand Paper 50\nApply Trek followed by project\nAnalyse\nLesson Plan\nUnit Objective Bloom’s Content Type of Duration\nNo Level Class\n1 Recognize the Understand Overview of LOL (include activity Lecture & 1 hour\nneed for life on introducing self) reflection\nskills and values Class activity – presentation on Activity 1 hour\nfavorite cricket captain in IPL and\nthe skills and values they\ndemonstrate\nSelf-work with immersion – Immersion 2 hours\ninterview a maid, watchman, activity\nsweeper, cab driver, beggar and\nnarrate what you think are the\nvalues that drive them\nOverview of business Lecture 1 hour\ncommunication with videos\nActivity: Write a newspaper Class 1 hour\nreport on an IPL match activity\nwith 3\niterations -\nFormative\nEvaluation\nActivity: Record a conversation Class 1 hour\nbetween a celebrity and an activity\ninterviewer with 3\niterations -\nFormative\nEvaluation\nQuiz Time Summative 30 mins\nEvaluation",
+            "tables": [
+                [
+                    [
+                        "C1.6.3",
+                        "Apply",
+                        "Group Assignment – community service",
+                        "5"
+                    ],
+                    [
+                        "C1.6.4",
+                        "Understand",
+                        "Group activities",
+                        "3"
+                    ],
+                    [
+                        "C1.6.5",
+                        "Apply",
+                        "Record a conversation",
+                        "3"
+                    ],
+                    [
+                        "Summative Assessment based on End Semester Project",
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "Bloom’s Level",
+                        "",
+                        null,
+                        ""
+                    ],
+                    [
+                        "Understand",
+                        "Paper\nTrek followed by project",
+                        null,
+                        "50"
+                    ],
+                    [
+                        "Apply",
+                        null,
+                        null,
+                        null
+                    ],
+                    [
+                        "Analyse",
+                        null,
+                        null,
+                        null
+                    ]
+                ],
+                [
+                    [
+                        "Unit\nNo",
+                        "Objective",
+                        "Bloom’s\nLevel",
+                        "Content",
+                        "Type of\nClass",
+                        "Duration"
+                    ],
+                    [
+                        "1",
+                        "Recognize the\nneed for life\nskills and values",
+                        "Understand",
+                        "Overview of LOL (include activity\non introducing self)",
+                        "Lecture &\nreflection",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Class activity – presentation on\nfavorite cricket captain in IPL and\nthe skills and values they\ndemonstrate",
+                        "Activity",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Self-work with immersion –\ninterview a maid, watchman,\nsweeper, cab driver, beggar and\nnarrate what you think are the\nvalues that drive them",
+                        "Immersion\nactivity",
+                        "2 hours"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Overview of business\ncommunication",
+                        "Lecture\nwith videos",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Activity: Write a newspaper\nreport on an IPL match",
+                        "Class\nactivity\nwith 3\niterations -\nFormative\nEvaluation",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Activity: Record a conversation\nbetween a celebrity and an\ninterviewer",
+                        "Class\nactivity\nwith 3\niterations -\nFormative\nEvaluation",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Quiz Time",
+                        "Summative\nEvaluation",
+                        "30 mins"
+                    ]
+                ]
+            ]
+        },
+        {
+            "page_number": 13,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nUnit Objective Bloom’s Content Type of Duration\nNo Level Class\nfor Unit\nRecognize own Understand Self-awareness – identity, body Anubhaab 4 hours\nstrengths and awareness, stress management Activities\nopportunities\n(Please\nconduct at\nleast one\nactivity per\nweek and\ninclude the\nMeditation\nsession in it)\n2 Understand the Understand Essential Grammar – I: Refresher Lecture 1 hour\nbasic tenets of on Parts of Speech – Listen to an with audio\ncommunication audio clip and note down the and video\ndifferent parts of speech\nUnit name: Be At followed by discussion\nEase (BAE) (in Tenses: Applications of tenses in\nMillennial lingo it Functional Grammar – Take a\nmeans Before quiz and then discuss\nAnyone Else)\nSentence formation (general & Lecture 1 hour\nTechnical), Common errors, with\nVoices. Show sequence from film video/audio\nwhere a character uses wrong\nsentence structure (e.g. Zindagi\nNa Milegi Dobara where the\ncharacters use ‘the’ before every\nword)\nCommunication Skills: Overview\nof Communication Skills\nBarriers of communication,\nEffective communication\n1 hour\nActivity 1 hour\nTypes of communication- verbal based\nand non – verbal – Role-play learning\nbased learning",
+            "tables": [
+                [
+                    [
+                        "Unit\nNo",
+                        "Objective",
+                        "Bloom’s\nLevel",
+                        "Content",
+                        "Type of\nClass",
+                        "Duration"
+                    ],
+                    [
+                        "",
+                        "",
+                        "",
+                        "",
+                        "for Unit",
+                        ""
+                    ],
+                    [
+                        null,
+                        "Recognize own\nstrengths and\nopportunities",
+                        "Understand",
+                        "Self-awareness – identity, body\nawareness, stress management",
+                        "Anubhaab\nActivities\n(Please\nconduct at\nleast one\nactivity per\nweek and\ninclude the\nMeditation\nsession in it)",
+                        "4 hours"
+                    ],
+                    [
+                        "2",
+                        "Understand the\nbasic tenets of\ncommunication\nUnit name: Be At\nEase (BAE) (in\nMillennial lingo it\nmeans Before\nAnyone Else)",
+                        "Understand",
+                        "Essential Grammar – I: Refresher\non Parts of Speech – Listen to an\naudio clip and note down the\ndifferent parts of speech\nfollowed by discussion\nTenses: Applications of tenses in\nFunctional Grammar – Take a\nquiz and then discuss",
+                        "Lecture\nwith audio\nand video",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Sentence formation (general &\nTechnical), Common errors,\nVoices. Show sequence from film\nwhere a character uses wrong\nsentence structure (e.g. Zindagi\nNa Milegi Dobara where the\ncharacters use ‘the’ before every\nword)",
+                        "Lecture\nwith\nvideo/audio",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Communication Skills: Overview\nof Communication Skills\nBarriers of communication,\nEffective communication",
+                        "",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        "",
+                        "",
+                        "Types of communication- verbal\nand non – verbal – Role-play\nbased learning",
+                        "Activity\nbased\nlearning",
+                        "1 hour"
+                    ]
+                ]
+            ]
+        },
+        {
+            "page_number": 14,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nUnit Objective Bloom’s Content Type of Duration\nNo Level Class\nImportance of Questioning\nActivity 1 hour\nListening Skills: Law of nature- based\nImportance of listening skills, learning\nDifference between listening and\nhearing, Types of listening.\nRecognize own Understand Expressing self, connecting with Anubhaab 4 hours\nstrengths and emotions, visualizing and Activities\nopportunities experiencing purpose\n(Please\nconduct at\nleast one\nactivity per\nweek and\ninclude the\nMeditation\nsession in it)\nApply the basic Apply Activity: Skit based on Formative 4 hours\ncommunication communication skills Evaluation\npractices in Evaluation on Listening skills – Formative 30 mins\ndifferent types of listen to recording and answer Evaluation\ncommunication questions based on them\n3 Understand the Understand Email writing: Formal and Activity 1 hour\nbasic tenets of informal emails, activity based\ncommunication learning\nTalk Mail Write Verbal communication: Audio and 30\n(TMW) - In Pronunciation, clarity of speech video based minutes\nMillennial it learning\nmeans That Vocabulary Enrichment: Activity 1 hour\nMoment When Exposure to words from General based\nService List (GSL) by West, learning\nAcademic word list (AWL) (Group\ntechnical specific terms related Discussion)\nto the field of technology, Flipped\nphrases, idioms, significant classroom\nabbreviations formal business where\nvocabulary – Read Economic students\nTimes, Reader’s Digest, National will study\nGeographic and take part in a words",
+            "tables": [
+                [
+                    [
+                        "Unit\nNo",
+                        "Objective",
+                        "Bloom’s\nLevel",
+                        "Content",
+                        "Type of\nClass",
+                        "Duration"
+                    ],
+                    [
+                        "",
+                        "",
+                        "",
+                        "Importance of Questioning",
+                        "",
+                        ""
+                    ],
+                    [
+                        null,
+                        "",
+                        "",
+                        "Listening Skills: Law of nature-\nImportance of listening skills,\nDifference between listening and\nhearing, Types of listening.",
+                        "Activity\nbased\nlearning",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        "Recognize own\nstrengths and\nopportunities",
+                        "Understand",
+                        "Expressing self, connecting with\nemotions, visualizing and\nexperiencing purpose",
+                        "Anubhaab\nActivities\n(Please\nconduct at\nleast one\nactivity per\nweek and\ninclude the\nMeditation\nsession in it)",
+                        "4 hours"
+                    ],
+                    [
+                        null,
+                        "Apply the basic\ncommunication\npractices in\ndifferent types of\ncommunication",
+                        "Apply",
+                        "Activity: Skit based on\ncommunication skills",
+                        "Formative\nEvaluation",
+                        "4 hours"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Evaluation on Listening skills –\nlisten to recording and answer\nquestions based on them",
+                        "Formative\nEvaluation",
+                        "30 mins"
+                    ],
+                    [
+                        "3",
+                        "Understand the\nbasic tenets of\ncommunication\nTalk Mail Write\n(TMW) - In\nMillennial it\nmeans That\nMoment When",
+                        "Understand",
+                        "Email writing: Formal and\ninformal emails, activity",
+                        "Activity\nbased\nlearning",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Verbal communication:\nPronunciation, clarity of speech",
+                        "Audio and\nvideo based\nlearning",
+                        "30\nminutes"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Vocabulary Enrichment:\nExposure to words from General\nService List (GSL) by West,\nAcademic word list (AWL)\ntechnical specific terms related\nto the field of technology,\nphrases, idioms, significant\nabbreviations formal business\nvocabulary – Read Economic\nTimes, Reader’s Digest, National\nGeographic and take part in a",
+                        "Activity\nbased\nlearning\n(Group\nDiscussion)\nFlipped\nclassroom\nwhere\nstudents\nwill study\nwords",
+                        "1 hour"
+                    ]
+                ]
+            ]
+        },
+        {
+            "page_number": 15,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nUnit Objective Bloom’s Content Type of Duration\nNo Level Class\nGD, using the words you before\nlearnt/liked from the articles. coming to\nGroup discussion using words class\nlearnt\nPractice: Toastmaster style Table Activity 2 hours\nTopics speech with evaluation based over 2/3\nlearning days\nWritten Communication: Activity 1 hour\nSummary writing, story writing based\nlearning\nBuild your CV – start writing your Formative 30\ncomprehensive CV including Evaluation minutes\nevery achievement in your life,\nno format, no page limit\nApply the basic Apply Project: Create a podcast on a Formative 1 hour\ncommunication topic that will interest college Evaluation\npractices in students\ndifferent types of\ncommunication\nRecognize own Understand Life skill: Stress management, Anubhaab 4 hours\nstrengths and working with rhythm and Activities\nopportunities balance, colours, and teamwork\n(Please\nconduct at\nleast one\nactivity per\nweek and\ninclude the\nMeditation\nsession in it)\nApply the basic Apply Project: Create a musical using Formative 2 hours\ncommunication the learnings from unit Evaluation\npractices in\ndifferent types of\ncommunication\n4 Unit 4 Understand Understanding Life Skills: Movie Interactive 3 hours\nRecognize the based learning – Pursuit of learning\nneed for life Happyness. What are the skills\nskills and values and values you can identify, what",
+            "tables": [
+                [
+                    [
+                        "Unit\nNo",
+                        "Objective",
+                        "Bloom’s\nLevel",
+                        "Content",
+                        "Type of\nClass",
+                        "Duration"
+                    ],
+                    [
+                        "",
+                        "",
+                        "",
+                        "GD, using the words you\nlearnt/liked from the articles.\nGroup discussion using words\nlearnt",
+                        "before\ncoming to\nclass",
+                        ""
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Practice: Toastmaster style Table\nTopics speech with evaluation",
+                        "Activity\nbased\nlearning",
+                        "2 hours\nover 2/3\ndays"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Written Communication:\nSummary writing, story writing",
+                        "Activity\nbased\nlearning",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Build your CV – start writing your\ncomprehensive CV including\nevery achievement in your life,\nno format, no page limit",
+                        "Formative\nEvaluation",
+                        "30\nminutes"
+                    ],
+                    [
+                        null,
+                        "Apply the basic\ncommunication\npractices in\ndifferent types of\ncommunication",
+                        "Apply",
+                        "Project: Create a podcast on a\ntopic that will interest college\nstudents",
+                        "Formative\nEvaluation",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        "Recognize own\nstrengths and\nopportunities",
+                        "Understand",
+                        "Life skill: Stress management,\nworking with rhythm and\nbalance, colours, and teamwork",
+                        "Anubhaab\nActivities\n(Please\nconduct at\nleast one\nactivity per\nweek and\ninclude the\nMeditation\nsession in it)",
+                        "4 hours"
+                    ],
+                    [
+                        null,
+                        "Apply the basic\ncommunication\npractices in\ndifferent types of\ncommunication",
+                        "Apply",
+                        "Project: Create a musical using\nthe learnings from unit",
+                        "Formative\nEvaluation",
+                        "2 hours"
+                    ],
+                    [
+                        "4",
+                        "Unit 4\nRecognize the\nneed for life\nskills and values",
+                        "Understand",
+                        "Understanding Life Skills: Movie\nbased learning – Pursuit of\nHappyness. What are the skills\nand values you can identify, what",
+                        "Interactive\nlearning",
+                        "3 hours"
+                    ]
+                ]
+            ]
+        },
+        {
+            "page_number": 16,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\nUnit Objective Bloom’s Content Type of Duration\nNo Level Class\ncan you relate to?\nUnit name:\nRealities of\nFacing Life\n(ROFL)\nIntroduction to life skills Activity and 1 hour\nWhat are the critical life skills Video\nMultiple Intelligences Video and 1 hour\nEmbracing diversity – Activity on activity\nappreciation of diversity based\nApply the life Apply Life skill: Community service – Field work: 10 hours\nskills to different work with an NGO and make a Formative\nsituations presentation Evaluation\nLife skill: Join a trek – Values to Field work: 12 hours\nbe learned: Leadership, Formative\nteamwork, dealing with Evaluation\nambiguity, managing stress,\nmotivating people, creativity,\nresult orientation\nTOTAL 65 hours\nSummative Bloom’s Type of Assessment Marks Total\nEvaluation Level\nUnderstand Knowledge Test 20 marks 50 marks\nApply Project (to be evaluated by TCS) 20 marks\nApply Group discussion (to be 10 marks\nevaluated by TCS)\nInduction Program (Non Credit)",
+            "tables": [
+                [
+                    [
+                        "Unit\nNo",
+                        "Objective",
+                        "Bloom’s\nLevel",
+                        "Content",
+                        "Type of\nClass",
+                        "Duration"
+                    ],
+                    [
+                        "",
+                        "Unit name:\nRealities of\nFacing Life\n(ROFL)",
+                        "",
+                        "can you relate to?",
+                        "",
+                        ""
+                    ],
+                    [
+                        null,
+                        "",
+                        "",
+                        "Introduction to life skills\nWhat are the critical life skills",
+                        "Activity and\nVideo",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        "",
+                        "",
+                        "Multiple Intelligences\nEmbracing diversity – Activity on\nappreciation of diversity",
+                        "Video and\nactivity\nbased",
+                        "1 hour"
+                    ],
+                    [
+                        null,
+                        "Apply the life\nskills to different\nsituations",
+                        "Apply",
+                        "Life skill: Community service –\nwork with an NGO and make a\npresentation",
+                        "Field work:\nFormative\nEvaluation",
+                        "10 hours"
+                    ],
+                    [
+                        null,
+                        null,
+                        null,
+                        "Life skill: Join a trek – Values to\nbe learned: Leadership,\nteamwork, dealing with\nambiguity, managing stress,\nmotivating people, creativity,\nresult orientation",
+                        "Field work:\nFormative\nEvaluation",
+                        "12 hours"
+                    ],
+                    [
+                        "TOTAL",
+                        null,
+                        null,
+                        null,
+                        null,
+                        "65 hours"
+                    ],
+                    [
+                        "",
+                        "Summative\nEvaluation",
+                        "Bloom’s\nLevel",
+                        "Type of Assessment",
+                        "Marks",
+                        "Total"
+                    ],
+                    [
+                        null,
+                        null,
+                        "Understand",
+                        "Knowledge Test",
+                        "20 marks",
+                        "50 marks"
+                    ],
+                    [
+                        null,
+                        null,
+                        "Apply",
+                        "Project (to be evaluated by TCS)",
+                        "20 marks",
+                        null
+                    ],
+                    [
+                        null,
+                        null,
+                        "Apply",
+                        "Group discussion (to be\nevaluated by TCS)",
+                        "10 marks",
+                        null
+                    ]
+                ]
+            ]
+        },
+        {
+            "page_number": 17,
+            "text": "B.E. /B.Tech in Computer Science & Business Systems\nSemester 1\n(To be Finalised by Respective Institute)",
+            "tables": []
+        }
+    ]
+}
